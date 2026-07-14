@@ -16,19 +16,26 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 32px 24px;
+      padding: 36px 24px;
     }
 
     .card {
       width: 100%;
-      max-width: 680px;
+      max-width: 700px;
     }
 
+    /* ── HEADER ── */
     .header {
       display: flex;
       align-items: center;
       justify-content: space-between;
       margin-bottom: 36px;
+    }
+
+    .logos {
+      display: flex;
+      align-items: center;
+      gap: 14px;
     }
 
     .picker-logo {
@@ -38,78 +45,175 @@
       letter-spacing: -0.5px;
     }
 
-    .client-tag {
+    .sep {
+      font-size: 18px;
+      color: #334155;
+      font-weight: 300;
+    }
+
+    .olimpica-logo {
+      background: #fff;
+      border-radius: 6px;
+      padding: 4px 10px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+    }
+
+    .olimpica-logo img {
+      height: 24px;
+      width: auto;
+      display: block;
+    }
+
+    .date-tag {
       font-size: 11px;
       font-weight: 600;
-      color: #64748b;
+      color: #475569;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
 
+    /* ── HEADLINE ── */
     .headline {
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 800;
       line-height: 1.2;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
       color: #f1f5f9;
     }
 
     .subline {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 500;
       color: #64748b;
-      margin-bottom: 40px;
+      margin-bottom: 32px;
     }
 
+    /* ── KPIs ── */
     .kpis {
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 16px;
-      margin-bottom: 36px;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 24px;
     }
 
     .kpi {
       background: #1e293b;
       border: 1px solid #334155;
       border-radius: 16px;
-      padding: 24px 20px;
+      padding: 24px 22px;
     }
 
     .kpi-number {
-      font-size: 42px;
+      font-size: 44px;
       font-weight: 900;
       line-height: 1;
       margin-bottom: 12px;
     }
 
-    .kpi-number.accent { color: #38bdf8; }
-    .kpi-number.green { color: #4ade80; }
-    .kpi-number.orange { color: #fb923c; }
-
-    .kpi-label {
-      font-size: 12px;
-      font-weight: 600;
-      color: #94a3b8;
-      line-height: 1.5;
-    }
+    .kpi-number.red   { color: #f87171; }
+    .kpi-number.blue  { color: #38bdf8; }
 
     .kpi-label strong {
       display: block;
       color: #e2e8f0;
-      margin-bottom: 4px;
       font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 4px;
     }
 
-    .divider {
-      border: none;
-      border-top: 1px solid #1e293b;
-      margin-bottom: 28px;
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: #94a3b8;
+      line-height: 1.5;
     }
 
+    /* ── CARRIERS ── */
+    .carriers-block {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 24px;
+    }
+
+    .carriers-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    .carriers-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .carrier-chip {
+      background: #fff;
+      border-radius: 8px;
+      padding: 8px 12px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 80px;
+    }
+
+    .carrier-chip img {
+      height: 22px;
+      width: auto;
+      max-width: 90px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .carrier-chip.text-chip {
+      font-size: 12px;
+      font-weight: 700;
+      color: #1e293b;
+      letter-spacing: -0.3px;
+    }
+
+    .carrier-chip.didi-chip {
+      background: #ff6b00;
+      position: relative;
+    }
+
+    .carrier-chip.didi-chip img {
+      filter: brightness(0) invert(1);
+    }
+
+    .new-badge {
+      position: absolute;
+      top: -7px;
+      right: -7px;
+      background: #4ade80;
+      color: #052e16;
+      font-size: 8px;
+      font-weight: 800;
+      padding: 2px 5px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      white-space: nowrap;
+    }
+
+    .carrier-chip.didi-chip {
+      position: relative;
+    }
+
+    /* ── CTA ── */
     .cta-block {
       background: linear-gradient(135deg, #0c4a6e 0%, #0e7490 100%);
       border-radius: 14px;
-      padding: 24px 28px;
+      padding: 22px 26px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -125,34 +229,37 @@
 
     .cta-text span {
       display: block;
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 500;
       color: #7dd3fc;
       margin-top: 4px;
     }
 
-    .cta-badge {
+    .cta-btn {
       background: #38bdf8;
       color: #0c4a6e;
       font-size: 12px;
       font-weight: 800;
-      padding: 10px 18px;
+      padding: 12px 20px;
       border-radius: 8px;
       white-space: nowrap;
       text-transform: uppercase;
       letter-spacing: 0.5px;
+      cursor: pointer;
+      border: none;
+      font-family: 'Montserrat', sans-serif;
     }
 
     .footer {
-      margin-top: 24px;
+      margin-top: 20px;
       text-align: center;
       font-size: 11px;
       color: #334155;
     }
 
-    @media (max-width: 580px) {
+    @media (max-width: 560px) {
       .kpis { grid-template-columns: 1fr; }
-      .headline { font-size: 22px; }
+      .headline { font-size: 20px; }
       .kpi-number { font-size: 36px; }
       .cta-block { flex-direction: column; text-align: center; }
     }
@@ -161,50 +268,79 @@
 <body>
   <div class="card">
 
+    <!-- Header -->
     <div class="header">
-      <div class="picker-logo">picker</div>
-      <div class="client-tag">Droguerías Olímpica · Colombia</div>
+      <div class="logos">
+        <div class="picker-logo">picker</div>
+        <div class="sep">×</div>
+        <div class="olimpica-logo">
+          <img src="https://olimpica.vteximg.com.br/arquivos/logo.png" alt="Droguerías Olímpica" />
+        </div>
+      </div>
+      <div class="date-tag">Julio 2026</div>
     </div>
 
+    <!-- Headline -->
     <div class="headline">Dos razones para hablar esta semana.</div>
-    <div class="subline">Lo que cambió en el mercado — y cómo aplica directo a su operación.</div>
+    <div class="subline">Lo que cambió en el mercado — y cómo aplica directo a la operación de Olímpica.</div>
 
+    <!-- KPIs -->
     <div class="kpis">
 
       <div class="kpi">
-        <div class="kpi-number accent">18%</div>
+        <div class="kpi-number red">25–35%</div>
         <div class="kpi-label">
-          <strong>Lo que Rappi cobra por pedido</strong>
-          Picker orquesta su canal directo — misma cobertura, sin pagar comisión de plataforma.
+          <strong>Comisión de marketplace por pedido</strong>
+          Picker orquesta el canal directo de Olímpica — misma cobertura, sin pagar comisión de plataforma.
         </div>
       </div>
 
       <div class="kpi">
-        <div class="kpi-number green">DiDi</div>
-        <div class="kpi-label">
-          <strong>Se integra a Picker</strong>
-          Primer orquestador en CO que unifica canal propio + Rappi + DiDi Food + Domicilios.com en un solo panel.
-        </div>
-      </div>
-
-      <div class="kpi">
-        <div class="kpi-number orange">420</div>
+        <div class="kpi-number blue">420</div>
         <div class="kpi-label">
           <strong>Tiendas listas para operar</strong>
-          Sin cambiar su stack VTEX. Sin reemplazar lo que ya tienen. Un solo API encima de todo.
+          Sin cambiar su stack VTEX. Un solo API encima de lo que ya tienen — sin reemplazar nada.
         </div>
       </div>
 
     </div>
 
-    <hr class="divider" />
+    <!-- Carriers -->
+    <div class="carriers-block">
+      <div class="carriers-title">Todos sus canales actuales, ya integrados en Picker</div>
+      <div class="carriers-grid">
 
+        <div class="carrier-chip">
+          <img src="https://about.rappi.com/images/logo.png" alt="Rappi" />
+        </div>
+
+        <div class="carrier-chip">
+          <img src="https://assets.cabifil.es/images/logos_cabify/lo_cabify_primary.svg" alt="Cabify" />
+        </div>
+
+        <div class="carrier-chip">
+          <img src="https://mensajerosurbanos.com/wp-content/uploads/2021/05/header-LOGO_MU-3.png" alt="Mensajeros Urbanos" />
+        </div>
+
+        <div class="carrier-chip text-chip">Pibox</div>
+
+        <div class="carrier-chip text-chip">ARMI</div>
+
+        <div class="carrier-chip didi-chip">
+          <img src="https://web.didiglobal.com/images/logos/didi-logo-white.svg" alt="DiDi" />
+          <span class="new-badge">Próximo</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CTA -->
     <div class="cta-block">
       <div class="cta-text">
         ¿10 minutos para ver cómo se vería esto en la operación de Olímpica?
-        <span>Sin presentación — una llamada directa con pantalla compartida.</span>
+        <span>Sin presentación — pantalla compartida directa.</span>
       </div>
-      <div class="cta-badge">Agendar</div>
+      <button class="cta-btn" onclick="return false;">Agendar</button>
     </div>
 
     <div class="footer">picker · ricardoast@pickerexpress.com · (+52) 5591913442</div>
